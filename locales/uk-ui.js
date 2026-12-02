@@ -19,6 +19,7 @@
   document.documentElement.lang=isUk()?'uk':'es';
   if($('supportLanguage'))$('supportLanguage').value=window.CP_UI_LANG;
   localize('#supportLanguageLabel','Мова підтримки');
+  localize('#requestSupportLanguage','Запросити мову підтримки ↗');
   localize('#supportLanguageNote','Офіційні запитання та відповіді залишаються англійською. Український переклад призначений для навчання. Якщо ви помітили неточність, надішліть відгук.');
   localize('#navHome','Головна');
   localize('#navPractice','Про проєкт');
