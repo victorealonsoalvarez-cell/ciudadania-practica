@@ -1,4 +1,4 @@
-const CACHE='ciudadania-practica-v10-20261126-ukrainian';
+const CACHE='ciudadania-practica-v11-20261202-pending-practice';
 const APP_SHELL=['./','./index.html','./manifest.webmanifest','./icon.svg','./icon-192.png','./icon-512.png','./locales/vi-packs.js','./locales/vi-ui.js','./locales/uk-packs.preview.js','./locales/uk-ui.js'];
 self.addEventListener('install',event=>{
  event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(APP_SHELL)).then(()=>self.skipWaiting()));
