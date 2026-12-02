@@ -93,10 +93,10 @@
   set('#backStudy','← Đổi phiên bản bài thi');
   set('#about','ⓘ Thông tin về bài thi');
   set('#practiceTools > strong','Bài luyện tập của tôi');
-  set('#allQuestions','Tất cả câu hỏi');
+  set('#allQuestions','Câu hỏi chưa trả lời');
   const review=$el('reviewQuestions');
   if(review)text(review.firstChild,'Ôn câu trả lời sai (');
-  set('#reviewEmpty','Bạn đã sửa tất cả câu sai. Bạn có thể luyện tập lại khi muốn.');
+  set('#reviewEmpty','Bạn đã sửa tất cả câu sai. Bạn có thể tiếp tục các câu chưa trả lời.');
   set('#previous','← Câu trước');
   set('#clearMarks','Đặt lại tiến độ');
   set('#practiceTools details summary','Các đáp án có thể thay đổi');
@@ -218,7 +218,7 @@
   originalEndReview();
   if(isVi()){
    const left=reviewIndices().length;
-   $el('roundMessage').textContent=left?'Đã kết thúc lượt ôn tập. Còn '+left+' câu sai. Bạn có thể ôn lại theo thứ tự khác.':'🎉 Giỏi lắm! Bạn đã sửa tất cả câu sai. Hãy đặt lại tiến độ nếu muốn luyện từ đầu.';
+   $el('roundMessage').textContent=left?'Đã kết thúc lượt ôn tập. Còn '+left+' câu sai. Bạn có thể ôn lại theo thứ tự khác.':'🎉 Giỏi lắm! Bạn đã sửa tất cả câu sai. Tiếp tục các câu chưa trả lời hoặc đặt lại tiến độ nếu muốn luyện từ đầu.';
   }
  };
  const originalFinish=finishPracticeRound;
