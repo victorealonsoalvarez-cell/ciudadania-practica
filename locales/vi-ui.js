@@ -24,6 +24,7 @@
   const choice=$el('supportLanguage');
   if(choice)choice.value=window.CP_UI_LANG;
   set('#supportLanguageLabel','Ngôn ngữ hỗ trợ');
+  set('#requestSupportLanguage','Yêu cầu thêm ngôn ngữ hỗ trợ ↗');
   set('#supportLanguageNote','Câu hỏi và đáp án chính thức vẫn bằng tiếng Anh. Bản dịch tiếng Việt chỉ hỗ trợ việc ôn tập; nếu gặp lỗi, vui lòng gửi phản hồi.');
   set('#navHome','Trang chủ');
   set('#navPractice','Giới thiệu dự án');
