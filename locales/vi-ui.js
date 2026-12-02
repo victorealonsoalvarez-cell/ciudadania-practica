@@ -36,7 +36,7 @@
   set('#installApp','Cài đặt trên điện thoại');
   set('#home .welcome-copy > p.small:not(#installHelp)','Miễn phí · Không cần đăng ký · Trên điện thoại hoặc máy tính');
   set('#home .welcome-tutorial h2','Lần đầu sử dụng?');
-  set('#home .welcome-tutorial > p','Khám phá cách Ciudadanía Práctica hoạt động trong chưa đầy 40 giây.');
+  set('#home .welcome-tutorial > p','Hướng dẫn nhanh để bắt đầu luyện tập.');
   set('.pwa-count-label','Số lượt cài đặt Ciudadanía Práctica được ghi nhận');
   set('#pwaCountNote','Đếm từ khi tính năng được bật · Không phải số người dùng duy nhất');
   set('#home > div[style] .eyebrow','Được tạo ra để học tập');
