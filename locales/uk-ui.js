@@ -76,9 +76,9 @@
   localize('#backStudy','← Змінити версію тесту');
   localize('#about','ⓘ Інформація про тест');
   localize('#practiceTools > strong','Моя практика');
-  localize('#allQuestions','Усі запитання');
+  localize('#allQuestions','Запитання без відповіді');
   const review=$('reviewQuestions');if(review){const n=review.firstChild;if(!backup.has(n))backup.set(n,n.textContent);n.textContent=isUk()?'Повторити помилки (':backup.get(n)}
-  localize('#reviewEmpty','Ви вже виправили всі помилки! Можна почати тренування знову.');
+  localize('#reviewEmpty','Ви виправили всі помилки! Можна продовжити запитання без відповіді.');
   localize('#previous','← Попереднє');
   localize('#clearMarks','Скинути прогрес');
   localize('#practiceTools details summary','Відповіді, які можуть змінюватися');
@@ -164,7 +164,7 @@
   baseReview();
   if(isUk()){
    const n=reviewIndices().length;
-   $('roundMessage').textContent=n?'Повторення завершено. Залишилося '+n+' помилок.':'🎉 Чудова робота! Ви виправили всі помилки.';
+   $('roundMessage').textContent=n?'Повторення завершено. Залишилося '+n+' помилок.':'🎉 Чудова робота! Ви виправили всі помилки. Можна продовжити запитання без відповіді.';
   }
  };
  const baseNext=navigatePractice;
