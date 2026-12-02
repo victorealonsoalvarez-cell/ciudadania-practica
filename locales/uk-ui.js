@@ -29,7 +29,7 @@
   localizeHtml('#home .welcome-copy .lead','<strong>Слухайте запитання англійською та читайте пояснення українською.</strong> Навчайтеся у власному темпі, де вам зручно.');
   localize('#startHome','Почати підготовку →');
   localize('#home .welcome-tutorial h2','Ви тут уперше?');
-  localize('#home .welcome-tutorial > p','Скористайтеся короткою інструкцією для початку навчання.');
+  localize('#home .welcome-tutorial > p','Дізнайтеся, як працює Ciudadanía Práctica, менш ніж за 40 секунд.');
   const video=$('tutorialVideo');
   if(video)video.style.display=isUk()?'none':'';
   if($('ukQuickGuide'))$('ukQuickGuide').classList.toggle('hidden',!isUk());
